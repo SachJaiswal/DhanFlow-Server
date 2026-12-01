@@ -11,6 +11,7 @@ import { env } from "./infrastructure/config/env";
 import { getClient } from "./infrastructure/config/database";
 import user_router from "./presentation/http/routes/user_router";
 import auth_router from "./presentation/http/routes/auth_router";
+import lic_policy_router from "./presentation/http/routes/lic_policy_router";
 import const_router from "./shared/constants/router/constant_router";
 
 // =====================================================
@@ -57,6 +58,7 @@ app.get("/health", async (_req: Request, res: Response) => {
 
 app.use(user_router);
 app.use(auth_router);
+app.use(lic_policy_router);
 app.use(const_router);
 
 // =====================================================
