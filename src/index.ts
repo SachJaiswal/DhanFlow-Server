@@ -14,6 +14,7 @@ import auth_router from "./presentation/http/routes/auth_router";
 import lic_policy_router from "./presentation/http/routes/lic_policy_router";
 import rent_property_router from "./presentation/http/routes/rent_property_router";
 import loan_router from "./presentation/http/routes/loan_router";
+import misc_investment_router from "./presentation/http/routes/misc_investment_router";
 import const_router from "./shared/constants/router/constant_router";
 
 // =====================================================
@@ -63,6 +64,7 @@ app.use(auth_router);
 app.use(lic_policy_router);
 app.use(rent_property_router);
 app.use(loan_router);
+app.use(misc_investment_router);
 app.use(const_router);
 
 // =====================================================
